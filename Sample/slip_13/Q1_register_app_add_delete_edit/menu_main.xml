@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Save as res/menu/menu_main.xml (create the "menu" folder if it doesn't exist) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_add"
+        android:title="Add Record" />
+    <item
+        android:id="@+id/menu_edit"
+        android:title="Edit Record" />
+    <item
+        android:id="@+id/menu_delete"
+        android:title="Delete Record" />
+    <item
+        android:id="@+id/menu_view"
+        android:title="View All" />
+</menu>
