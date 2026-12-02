@@ -1,0 +1,9 @@
+Test Case ID,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status
+TC_SM_01,Valid login,"1. Open login page 2. Enter username/email 3. Enter password 4. Click Log in",user: demo_user@mail.com / pass: Demo@1234,User logged in; home feed displayed,Home feed displayed,Pass
+TC_SM_02,Invalid password,"1. Open login page 2. Enter valid username 3. Enter wrong password 4. Click Log in",user: demo_user@mail.com / pass: Wrong@000,Error 'Incorrect password' shown; login denied,'Incorrect password' shown,Pass
+TC_SM_03,Unregistered username,"1. Open login page 2. Enter unregistered username 3. Enter any password 4. Click Log in",user: nouser@mail.com / pass: Test@123,Error 'Account not found',Error shown,Pass
+TC_SM_04,Blank username and password,"1. Open login page 2. Click Log in with both fields empty",(blank),Validation messages for both fields,Validation messages displayed,Pass
+TC_SM_05,Password masking and show/hide,"1. Type password 2. Click show/hide eye icon",pass: Demo@1234,Password masked by default; visible when icon clicked,Password remains visible after icon click,Fail
+TC_SM_06,Remember me / Stay logged in,"1. Tick 'Remember me' 2. Login 3. Close and reopen browser",user: demo_user@mail.com / pass: Demo@1234,User remains logged in,Not executed - login server down,Blocked
+TC_SM_07,Forgot password link,"1. Click 'Forgot password?' 2. Enter registered email 3. Submit",email: demo_user@mail.com,Reset link sent confirmation,Confirmation shown,Pass
+TC_SM_08,Account lock after repeated failures,"1. Enter valid username 2. Enter wrong password 5 times",pass: Wrong@000 (x5),Account temporarily locked / CAPTCHA shown,CAPTCHA shown,Pass

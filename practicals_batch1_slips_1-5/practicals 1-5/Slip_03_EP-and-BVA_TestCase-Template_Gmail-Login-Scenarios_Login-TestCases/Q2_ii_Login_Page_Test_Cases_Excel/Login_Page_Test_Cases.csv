@@ -1,0 +1,8 @@
+Test Case ID,Test Scenario,Steps,Test Data,Expected Result,Actual Result,Status
+TC_LOGIN_01,Valid login,"1. Open login page 2. Enter username 3. Enter password 4. Click Login",user: testuser@abc.com / pass: Test@123,User redirected to dashboard,User redirected to dashboard,Pass
+TC_LOGIN_02,Invalid password,"1. Open login page 2. Enter valid username 3. Enter wrong password 4. Click Login",user: testuser@abc.com / pass: Wrong@999,Error 'Invalid username or password' shown,Error 'Invalid username or password' shown,Pass
+TC_LOGIN_03,Blank username,"1. Open login page 2. Leave username blank 3. Enter password 4. Click Login",user: (blank) / pass: Test@123,'Username is required' message shown,'Username is required' message shown,Pass
+TC_LOGIN_04,Login prevented when Password is blank,"1. Open login page 2. Enter valid username 3. Leave Password field blank 4. Click Login",user: testuser@abc.com / pass: (blank),Login prevented; message 'Password is required' displayed; user stays on login page,User stays on login page; 'Password is required' displayed,Pass
+TC_LOGIN_05,Both fields blank,"1. Open login page 2. Click Login without entering data",user: (blank) / pass: (blank),Validation messages for both fields; no login,Validation messages for both fields,Pass
+TC_LOGIN_06,Password masking,"1. Open login page 2. Type in password field",pass: Test@123,Characters displayed as dots/asterisks,Characters displayed as dots,Pass
+TC_LOGIN_07,Forgot password link,"1. Open login page 2. Click 'Forgot Password?'",N/A,Password recovery page opens,Page not loading (404),Fail

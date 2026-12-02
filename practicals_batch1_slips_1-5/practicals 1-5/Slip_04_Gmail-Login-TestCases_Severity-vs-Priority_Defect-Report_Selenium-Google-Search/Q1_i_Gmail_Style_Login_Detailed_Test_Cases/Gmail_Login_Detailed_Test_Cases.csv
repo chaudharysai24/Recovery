@@ -1,0 +1,8 @@
+Test Case ID,Test Scenario,Preconditions,Steps,Test Data,Expected Result,Actual Result,Status
+TC_GL_01,Valid credentials,"Registered account exists; login page open","1. Enter email 2. Click Next 3. Enter password 4. Click Next",user@gmail.com / Valid@123,User logged in and Inbox displayed,Inbox displayed,Pass
+TC_GL_02,Invalid password,"Registered account exists; login page open","1. Enter valid email 2. Click Next 3. Enter wrong password 4. Click Next",user@gmail.com / Wrong@999,Error 'Wrong password' shown; login denied,'Wrong password' shown,Pass
+TC_GL_03,Blank username,"Login page open","1. Leave email field empty 2. Click Next",(blank),Error 'Enter an email or phone number' displayed,Error displayed,Pass
+TC_GL_04,Blank password,"Valid email entered; password page displayed","1. Leave password field empty 2. Click Next",user@gmail.com / (blank),Error 'Enter a password' displayed; login denied,Error displayed,Pass
+TC_GL_05,Invalid email format,"Login page open","1. Enter email without domain 2. Click Next",user@ or user.gmail.com,Error 'Enter a valid email or phone number' / account not found,Error displayed,Pass
+TC_GL_06,Password masking,"Password page displayed","1. Type characters in password field",Valid@123,Characters shown as dots/asterisks,Characters masked,Pass
+TC_GL_07,Forgot Password navigation,"Password page displayed","1. Click 'Forgot password?' link",N/A,Account recovery page opens,Recovery page opened,Pass
